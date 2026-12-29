@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "b60459fca99386f0f996cd1da3c93fe8e071ee8505d5b1998d4856d44f9b15ba",
+  "commit": "9306596a2bf15c1343bc023b497465ed0a32909d",
+  "driver_notices": {
+    ".xgc2/licenses/fastcrc-file-notices.txt": "4d18567fa705838dc6ab412394b3b93583ac3b22248f11d0c24e3e49ac247f84",
+    ".xgc2/licenses/rapidjson-1.1.0.txt": "06f77c8ef1b02f3072ff1e49dc902c53c3c332cc0a6bfc7014a84b9a97333963",
+    ".xgc2/licenses/rapidxml-1.13.txt": "371a96d3eba88eb8860adff8f177af16b60958aa8f53d95229efef99e3b23ea0",
+    ".xgc2/licenses/rapidxml-file-notice.txt": "776f24d46e3c5152c385af7ed0943e1ce5973558ed77af54b5d804426feaef50",
+    "LICENSE.txt": "a59519135db72316a2055c30723a102e9970baa2457e39078c413a8cca9d4ef1",
+    "LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt": "8ef0acc5959c711a21a16006d3d2d4a5bd6a99ef738a511087cbb67c9fef90e2",
+    "NOTICE": "683c22283c85e988144427a0ae80ad403e908561a23fb01ceb49b9a53f055d1b",
+    "livox_ros_driver/common/FastCRC/LICENSE.md": "6b81861f7fa80287abf6ef302fdb4f770a3903ce6e1bdc44ea913c9e703bfa17"
+  },
+  "repository": "Livox-SDK/Livox-SDK",
+  "ros_package": "livox_ros_driver",
+  "sdk_header_notices": {
+    "sdk_core/include/third_party/spdlog/spdlog/fmt/bundled/format.h": 26,
+    "sdk_core/src/third_party/FastCRC/FastCRCsw.cpp": 23
+  },
+  "sdk_notices": [
+    "LICENSE.txt",
+    "sdk_core/include/third_party/spdlog/spdlog/fmt/bundled/LICENSE.rst",
+    "sdk_core/src/third_party/FastCRC/LICENSE.md"
+  ],
+  "static_library": "liblivox_sdk_static.a"
+}

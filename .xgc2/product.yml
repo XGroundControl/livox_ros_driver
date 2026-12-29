@@ -1,0 +1,51 @@
+schema: xgc2.product.v1
+id: livox-ros-driver
+name: Livox ROS Driver
+version: 2.6.0-8
+kind: ros1-apt
+summary: ROS1 Noetic package for the first-generation Livox ROS driver.
+ros:
+  distro: noetic
+  packages:
+  - livox_ros_driver
+apt:
+  distribution: focal
+  install:
+  - ros-noetic-livox-ros-driver
+  packages:
+  - ros-noetic-livox-ros-driver
+  package_architectures:
+    ros-noetic-livox-ros-driver:
+    - amd64
+    - arm64
+  depends:
+  - libapr1
+  - ros-noetic-message-runtime
+  - ros-noetic-pcl-ros
+  - ros-noetic-rosbag
+  - ros-noetic-roscpp
+  - ros-noetic-rospy
+  - ros-noetic-sensor-msgs
+  - ros-noetic-std-msgs
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-noetic-livox-ros-driver
+
+    '
+  smoke_test: 'rospack find livox_ros_driver
+
+    '
+ownership:
+  paths:
+  - /opt/ros/noetic/share/livox_ros_driver
+  - /opt/ros/noetic/include/livox_ros_driver
+  - /opt/ros/noetic/lib/livox_ros_driver
+  - /usr/share/doc/ros-noetic-livox-ros-driver
+release:
+  repository: XGroundControl/livox_ros_driver
+  ref: main
+  workflow: release.yml
+  ci_workflow: ci.yml
+  apt_versions:
+    focal: 2.6.0-8
