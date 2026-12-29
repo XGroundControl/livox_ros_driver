@@ -42,4 +42,5 @@ grep -q "ros-noetic-livox-ros-driver" "${REPO_ROOT}/.xgc2/scripts/package_debs.s
 grep -q "workflow_dispatch:" "${REPO_ROOT}/.github/workflows/release.yml"
 
 python3 -B "${REPO_ROOT}/.xgc2/tests/test_sdk.py"
+python3 -B "${REPO_ROOT}/.xgc2/tests/test_maintainer.py"
 echo "Package compliance check passed"
